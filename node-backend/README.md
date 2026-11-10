@@ -257,7 +257,7 @@ const task = await relay.tasks.create({
   ],
 });
 
-console.log('Task created:', task.task.taskId);
+console.log('Task created:', task.task.id);
 console.log('Delivery fee: ₦' + task.pricing.total / 100);
 ```
 
