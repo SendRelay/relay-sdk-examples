@@ -1,6 +1,6 @@
 # Node.js Backend Example
 
-Complete Node.js/Express backend demonstrating the Relay Server SDK (`@relay-sdk/sdk-node`).
+Complete Node.js/Express backend demonstrating the SendRelay Server SDK (`@relay-sdk/sdk-node`).
 
 ## Features
 
@@ -15,7 +15,7 @@ Complete Node.js/Express backend demonstrating the Relay Server SDK (`@relay-sdk
 ## Prerequisites
 
 - Node.js 18+
-- A Relay API key from the [dashboard](https://dashboard.sendrelay.com.ng). Start with an `sk_test_` key: test tasks play out as simulated deliveries and never move money.
+- A SendRelay API key from the [dashboard](https://dashboard.sendrelay.com.ng). Start with an `sk_test_` key: test tasks play out as simulated deliveries and never move money.
 
 ## Setup
 
@@ -33,7 +33,7 @@ Copy `.env.example` to `.env`:
 cp .env.example .env
 ```
 
-Add your Relay API key:
+Add your SendRelay API key:
 
 ```env
 RELAY_API_KEY=sk_test_your_api_key_here
@@ -41,7 +41,7 @@ RELAY_WEBHOOK_SECRET=whsec_your_webhook_secret_here
 PORT=3001
 ```
 
-`RELAY_BASE_URL` is only for running against a local Relay API (for example `http://127.0.0.1:8790`). Leave it empty to use production.
+`RELAY_BASE_URL` is only for running against a local SendRelay API (for example `http://127.0.0.1:8790`). Leave it empty to use production.
 
 ### 3. Run Development Server
 
@@ -354,7 +354,7 @@ MIT
 
 ### Restrict live deliveries to your fleets
 
-The quote and create endpoints forward `preferences` to Relay. Include the same
+The quote and create endpoints forward `preferences` to SendRelay. Include the same
 preferences in both requests:
 
 ```json

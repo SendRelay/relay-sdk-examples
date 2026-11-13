@@ -1,8 +1,8 @@
-# Relay SDK Examples
+# SendRelay SDK Examples
 
-Official examples for the Relay Delivery Platform SDKs.
+Official examples for the SendRelay Delivery Platform SDKs.
 
-These examples demonstrate how to integrate Relay into your applications using our published npm packages.
+These examples demonstrate how to integrate SendRelay into your applications using our published npm packages.
 
 ## 📦 SDKs used here
 
@@ -10,7 +10,7 @@ These examples demonstrate how to integrate Relay into your applications using o
 - **[@relay-sdk/react](https://www.npmjs.com/package/@relay-sdk/react)** - React hooks for live tracking
 - **[@relay-sdk/vue](https://www.npmjs.com/package/@relay-sdk/vue)** - Vue composables for live tracking
 
-Relay also has SDKs for Python, Go, Java, Svelte, React Native, Flutter, Swift and Kotlin. See [Choosing an SDK](https://docs.sendrelay.com.ng/sdks).
+SendRelay also has SDKs for Python, Go, Java, Svelte, React Native, Flutter, Swift and Kotlin. See [Choosing an SDK](https://docs.sendrelay.com.ng/sdks).
 
 ## 🚀 Examples
 

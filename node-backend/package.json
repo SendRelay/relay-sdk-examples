@@ -1,7 +1,7 @@
 {
   "name": "relay-node-backend-example",
   "version": "1.0.0",
-  "description": "Example Node.js backend using Relay Server SDK",
+  "description": "Example Node.js backend using SendRelay Server SDK",
   "private": true,
   "type": "module",
   "scripts": {

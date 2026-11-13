@@ -1,7 +1,7 @@
 <template>
 	<div class="app">
 		<header class="header">
-			<h1>🚚 Relay Task Tracker</h1>
+			<h1>🚚 SendRelay Task Tracker</h1>
 			<div class="status-bar">
 				<div class="status-item">
 					<span class="status-label">Connection:</span>

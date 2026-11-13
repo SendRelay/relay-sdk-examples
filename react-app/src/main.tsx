@@ -19,7 +19,7 @@ async function getToken(taskIds: string[]) {
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
 	<React.StrictMode>
-		{/* VITE_RELAY_REALTIME_URL only matters when you run against a local Relay API. */}
+		{/* VITE_RELAY_REALTIME_URL only matters when you run against a local SendRelay API. */}
 		<RelayProvider getToken={getToken} url={import.meta.env.VITE_RELAY_REALTIME_URL || undefined}>
 			<App />
 		</RelayProvider>

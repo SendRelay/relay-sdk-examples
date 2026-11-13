@@ -18,7 +18,7 @@ createApp(App)
 				if (!res.ok) throw new Error(`Token request failed (${res.status})`);
 				return (await res.json()).token;
 			},
-			// Only matters when you run against a local Relay API.
+			// Only matters when you run against a local SendRelay API.
 			url: import.meta.env.VITE_RELAY_REALTIME_URL || undefined,
 		}),
 	)

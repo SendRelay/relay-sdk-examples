@@ -1,5 +1,5 @@
 /**
- * Relay Node.js Backend Example
+ * SendRelay Node.js Backend Example
  *
  * Demonstrates how to use @relay-sdk/sdk-node to:
  * - Create and manage delivery tasks
@@ -28,10 +28,10 @@ app.use(
 	})
 );
 
-// Initialize Relay SDK
+// Initialize SendRelay SDK
 const relay = new RelayClient({
 	apiKey: process.env.RELAY_API_KEY!,
-	// Only set RELAY_BASE_URL to run against a local Relay API.
+	// Only set RELAY_BASE_URL to run against a local SendRelay API.
 	baseUrl: process.env.RELAY_BASE_URL || undefined,
 });
 
@@ -185,7 +185,7 @@ app.post('/api/session-token', async (req, res) => {
 /**
  * Webhook endpoint
  *
- * Receives webhook events from Relay
+ * Receives webhook events from SendRelay
  */
 app.post('/api/webhooks/relay', async (req, res) => {
 	try {
@@ -243,7 +243,7 @@ app.post('/api/webhooks/relay', async (req, res) => {
 
 // Start server
 app.listen(PORT, () => {
-	console.log(`🚀 Relay Node.js Example running on http://localhost:${PORT}`);
+	console.log(`🚀 SendRelay Node.js Example running on http://localhost:${PORT}`);
 	console.log(`   Environment: ${relay.environment}`);
 	console.log('');
 	console.log('Example requests:');

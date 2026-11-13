@@ -39,7 +39,7 @@ VITE_BACKEND_URL=http://localhost:3001
 VITE_TASK_ID=<your taskId>
 ```
 
-`VITE_RELAY_REALTIME_URL` is only for running against a local Relay API. Leave it empty to use production.
+`VITE_RELAY_REALTIME_URL` is only for running against a local SendRelay API. Leave it empty to use production.
 
 ### 4. Run it
 

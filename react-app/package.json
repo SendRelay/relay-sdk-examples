@@ -1,7 +1,7 @@
 {
   "name": "relay-react-app-example",
   "version": "1.0.0",
-  "description": "Example React app using the Relay React SDK",
+  "description": "Example React app using the SendRelay React SDK",
   "private": true,
   "type": "module",
   "scripts": {

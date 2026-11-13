@@ -1,7 +1,7 @@
 {
   "name": "relay-vue-app-example",
   "version": "1.0.0",
-  "description": "Example Vue 3 app using the Relay Vue SDK",
+  "description": "Example Vue 3 app using the SendRelay Vue SDK",
   "private": true,
   "type": "module",
   "scripts": {
