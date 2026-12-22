@@ -191,13 +191,20 @@ Authenticate this endpoint and verify task ownership before using it in producti
 
 ## Webhook Handling
 
+Use `@relay-sdk/sdk-node` 1.18.0 or later within the 1.x series, as required by this example. Set `RELAY_WEBHOOK_SECRET` to your configured signing secret; reject missing or empty values before calling verification.
+
 This example verifies webhook signatures. Verify the raw request body exactly as it arrived: re-serialising the parsed JSON can change it and break the signature.
 
 ```typescript
 app.post('/api/webhooks/relay', async (req, res) => {
   const signature = req.headers['x-relay-signature'] as string;
-  const secret = process.env.RELAY_WEBHOOK_SECRET!;
-  const rawBody = req.rawBody.toString('utf8'); // kept by the express.json() verify hook
+  const secret = process.env.RELAY_WEBHOOK_SECRET;
+  // Kept by the express.json() verify hook in src/index.ts.
+  const rawBody = (req as express.Request & { rawBody?: Buffer }).rawBody?.toString('utf8');
+
+  if (!signature || !secret || !rawBody) {
+    return res.status(400).json({ error: 'Missing webhook signature, secret, or body' });
+  }
 
   const verification = relay.webhooks.verifySignature(rawBody, signature, secret);
 
